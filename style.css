@@ -34,6 +34,7 @@ body {
     width: 193px;
     height: 34px;
     background-color: #FDDE55;
+    display: flex;
 }
 .cmb{
     width: 1004px;
@@ -119,6 +120,8 @@ body {
     width: 923px;
     height: 48px;
     background-color: #26A451;
+    display: flex;
+    flex-direction: column;
 }
 .cv1{
     display: flex;
@@ -139,11 +142,14 @@ body {
     width: 165px;
     height: 31px;
     background-color: #27A452;
+     display: flex;
 }
 .rap{
     width: 258px;
     height: 40px;
     background-color: #FDDE51;
+    display: flex;
+   
 }
 .chi{
     width: 923px;
@@ -156,11 +162,13 @@ body {
     width: 924px;
     height: 29px;
     background-color: #26A351;
+    display: flex;
 }
 .qa1{
     width: 926px;
     height: 119px;
     background-color: #FDDD52;
+    display: flex;
 }
 .ch2{
     width: 500px;
@@ -177,11 +185,13 @@ body {
     width: 454px;
     height: 22px;
     background-color: #27A350;
+    display: flex;
 }
 .razm{
     width: 287px;
     height: 51px;
     background-color: #0658C6;
+    display: flex;
 }
 .rma1{
     width: 1004px;
@@ -241,4 +251,52 @@ body {
 .qam h2{
     margin-left: 20px;
     margin-top: -5px;
+}
+.v h1{
+   margin-left: 280px;
+    margin-top: -3px;
+    font-size: 40px;
+}
+.p h2{
+    margin-left: 40px;
+    margin-top: 1px;
+}
+.r h3{
+      margin-left: 60px;
+    margin-top: 8px;
+}
+.e h2{
+     margin-left: 20px;
+     margin-top: 1px;
+}
+.f h3{
+      margin-left: 20px;
+      margin-top: 8px;
+}
+.d{
+     margin-left: 8px;
+     margin-top: -24px;
+     font-size: 18px;
+}
+.w{
+     margin-left: 55px;
+     margin-top: -24px;
+     font-size: 18px;
+}
+.x{
+     margin-left: 55px;
+     margin-top: -12px;
+     font-size: 18px;
+     color: gray;
+}
+.razm h2{
+     margin-left: 40px;
+     margin-top: 8px;
+     font-size: 27px;
+     color: white;
+}
+.button h2{
+     margin-left: 20px;
+     margin-top: 6px;
+     font-size: 19px;
 }
